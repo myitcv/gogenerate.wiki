@@ -44,3 +44,12 @@ Equally, it is entirely possible to use generators in the construction of other 
 ### Tip: Use a common logging verbosity flag
 
 All generators should ideally be able to understand a well-defined, common log verbosity flag: we suggest `-gglog` (`go generate` log). Values range over
+
+### TODO: flesh out these points
+
+* New behaviour of `gg` with respect to deleting untyped gen files
+* Agree common flags for being verbose... e.g. `-ggv=warning` then use argument expansion (but keep it simple) - select from info, warning, error, and fatal
+* Define whether a generator is package level; that is it only needs to be invoked once (because it scan's the entire package), file level, or other (type level etc)
+* Can use command form... but this is only per file. So sometimes annotations using other identifiers (e.g. protoMarshalGen) more useful
+* Have generators log with a prefix of the generator name (for all lines of output)
+* Refer to github.com/myitcv/gogenerate package
