@@ -1,1 +1,1 @@
-Welcome to the gogenerate wiki!
+* [`go generate` Notes](https://github.com/myitcv/gogenerate/wiki/Go-Generate-Notes) - notes and tips on using `go generate`
