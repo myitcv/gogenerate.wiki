@@ -53,3 +53,4 @@ All generators should ideally be able to understand a well-defined, common log v
 * Can use command form... but this is only per file. So sometimes annotations using other identifiers (e.g. immutableGen) more useful
 * Have generators log with a prefix of the generator name (for all lines of output)
 * Refer to github.com/myitcv/gogenerate package
+* Document that `sortGen` and `immutableGen` are package level generators
