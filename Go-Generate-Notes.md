@@ -54,3 +54,4 @@ All generators should ideally be able to understand a well-defined, common log v
 * Have generators log with a prefix of the generator name (for all lines of output)
 * Refer to github.com/myitcv/gogenerate package
 * Document that `sortGen` and `immutableGen` are package level generators
+* Generator should never have to worry about removing files...
