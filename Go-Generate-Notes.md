@@ -51,6 +51,7 @@ All generators should ideally be able to understand a well-defined, common log v
 * Agree common flags for being verbose... e.g. `-ggv=warning` then use argument expansion (but keep it simple) - select from info, warning, error, and fatal
 * Define whether a generator is package level; that is it only needs to be invoked once (because it scan's the entire package), file level, or other (type level etc)
 * If the template for the generation includes references to any types defined in external packages then it makes sense to do some sort of file-based approach... because this way you can trivially have a generated equivalent that has the same imports
+* Work out at what level it makes sense to gather from your templates; then in a separate phase generate from the gathered values
 * Can use command form... but this is only per file. So sometimes annotations using other identifiers (e.g. immutableGen) more useful
 * Have generators log with a prefix of the generator name (for all lines of output)
 * Refer to github.com/myitcv/gogenerate package
