@@ -59,3 +59,7 @@ All generators should ideally be able to understand a well-defined, common log v
 * Generator should never have to worry about removing files... leave that to `gg`
 * Format the output... because it's nice to be able to read the generated output. Don't worry about `imports` formatting it; as part of wider CI-esque scripts you can easily run `goimports` on generated files after a run of `gg` or equivalent. If the formatting fails, write the unformatted code (so it can be inspected) and log a message to that effect
 * When `go generate` says it will run with the package name, it really means the name; not the import path
+* Different level generators; determines where you need to put `go generate` directive for a given generator:
+  * Declaration (e.g. type, function, method, const etc) - appears on/in/against declarations that are to be considered, e.g. `stringer`
+  * File - appears in files which are to be considered `keyGen`
+  * Package - appears at the file scope (potentially multiple times) but is then run _once) on all files in the package (hence making the multiple appearances redundant)
