@@ -56,5 +56,5 @@ All generators should ideally be able to understand a well-defined, common log v
 * Have generators log with a prefix of the generator name (for all lines of output)
 * Refer to github.com/myitcv/gogenerate package
 * Document that `sortGen` and `immutableGen` are package level generators
-* Generator should never have to worry about removing files...
+* Generator should never have to worry about removing files... leave that to `gg`
 * Format the output... because it's nice to be able to read the generated output. Don't worry about `imports` formatting it; as part of wider CI-esque scripts you can easily run `goimports` on generated files after a run of `gg` or equivalent. If the formatting fails, write the unformatted code (so it can be inspected) and log a message to that effect
