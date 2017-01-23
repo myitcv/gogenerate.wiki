@@ -63,3 +63,4 @@ All generators should ideally be able to understand a well-defined, common log v
   * Declaration (e.g. type, function, method, const etc) - appears on/in/against declarations that are to be considered, e.g. `stringer`
   * File - appears in files which are to be considered `keyGen`
   * Package - appears at the file scope (potentially multiple times) but is then run _once) on all files in the package (hence making the multiple appearances redundant)
+* Making generators package based has the advantage of speed; invoked less times per package...
