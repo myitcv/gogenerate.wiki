@@ -64,3 +64,4 @@ All generators should ideally be able to understand a well-defined, common log v
   * File - appears in files which are to be considered `keyGen`
   * Package - appears at the file scope (potentially multiple times) but is then run _once) on all files in the package (hence making the multiple appearances redundant)
 * Making generators package based has the advantage of speed; invoked less times per package...
+* Comment on why `gogenerate.DefaultLogLevel` needs to exist; interplay of `go generate` command (argument) parsing and the `gg` advice on passing log levels to generators
