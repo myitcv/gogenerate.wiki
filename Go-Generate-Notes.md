@@ -43,7 +43,7 @@ Equally, it is entirely possible to use generators in the construction of other 
 
 ### Tip: Use a common logging verbosity flag
 
-All generators should ideally be able to understand a well-defined, common log verbosity flag: we suggest `-gglog` (`go generate` log). Values range over
+All generators should ideally be able to understand a well-defined, common log verbosity flag: we suggest [`-gglog` (`go generate` log)](https://godoc.org/github.com/myitcv/gogenerate#LogFlag). This can then be controlled via [log levels](https://godoc.org/github.com/myitcv/gogenerate#LogLevel)
 
 ### TODO: flesh out these points
 
