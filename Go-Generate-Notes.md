@@ -4,6 +4,27 @@
 
 ![](https://s3-eu-west-1.amazonaws.com/github.com-myitcv-g/images/go_generate_overview.png)
 
+The help for `go generate` is also critical reading:
+
+```bash
+$ go help generate
+usage: go generate [-run regexp] [-n] [-v] [-x] [build flags] [file.go... | packages]
+
+Generate runs commands described by directives within existing
+files. Those commands can run any process but the intent is to
+create or update Go source files.
+
+Go generate is never run automatically by go build, go get, go test,
+and so on. It must be run explicitly.
+
+Go generate scans the file for directives, which are lines of
+the form,
+
+        //go:generate command argument...
+
+...
+```
+
 ### Glossary
 
 * **[`go generate`](https://blog.golang.org/generate)** - a Go command that helps facilitate the generation of Go code from Go code
