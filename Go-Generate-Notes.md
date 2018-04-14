@@ -28,6 +28,14 @@ It should also be possible to tell from the filename which generator/other creat
 
 Having a consistent naming strategy also makes it easier to identify files to ignore from checks like `go lint`
 
+All that said, it's also useful to have a well-defined comment within the file too. [This proposal](https://github.com/golang/go/issues/13560#issuecomment-277804473) outlines that the format should match the following case-sensitive regular expression:
+
+```go
+`^// Code generated .* DO NOT EDIT\.$`
+```
+
+Such a comment must appear as the first line of a properly formatted Go `//` comment, and that comment must appear before but not be attached to the package clause and before any `/* */` comment. This is similar to the rules for build tags.
+
 ### Tip: Make sure your generators are idempotent
 
 A non-idempotent generator will generally be caught by regenerating files as part of your CI (see above). The checklist generally involves:
