@@ -1,4 +1,4 @@
-# THIS PAGE HAS MOVED TO https://github.com/myitcv/x/blob/migrate_gogenerate_wiki/gogenerate/_doc/README.md
+# THIS PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/gogenerate/_doc/README.md
 
 ### Where does `go generate` fit into things? 
 
